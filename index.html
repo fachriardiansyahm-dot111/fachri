@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Sekolah</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+
+.gallery img {
+  height: 220px;
+  object-fit: cover;
+}
+
+footer {
+  background: #0d6efd;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">SMK NEGERI FACHRI</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+<li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+<li class="nav-item"><a class="nav-link" href="#eskul">Eskul</a></li>
+<li class="nav-item"><a class="nav-link" href="#prestasi">Prestasi</a></li>
+<li class="nav-item"><a class="nav-link" href="#ppdb">PPDB</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section id="beranda" class="hero d-flex align-items-center text-center">
+<div class="container">
+<h1 class="display-4 fw-bold">Selamat Datang di <span class="text-warning">SMK NEGERI FACHRI</span></h1>
+<p class="lead">Sekolah Unggul, Berprestasi, dan Berkarakter</p>
+<a href="#profil" class="btn btn-warning btn-lg mt-3">Lihat Profil</a>
+</div>
+</section>
+
+<!-- Profil -->
+<section id="profil" class="py-5">
+<div class="container">
+<h2 class="text-center fw-bold mb-4">Profil Sekolah</h2>
+
+<div class="row align-items-center">
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b"
+class="img-fluid rounded shadow">
+</div>
+
+<div class="col-md-6">
+<p>
+SMK Negeri Fachri adalah sekolah yang berkomitmen mencetak siswa
+berprestasi dengan pendidikan berkualitas, karakter kuat,
+dan keterampilan siap kerja.
+</p>
+<ul>
+<li>Akreditasi A</li>
+<li>Fasilitas modern</li>
+<li>Guru profesional</li>
+<li>Lingkungan belajar nyaman</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Ekstrakurikuler -->
+<section id="eskul" class="py-5 bg-light">
+<div class="container">
+<h2 class="text-center fw-bold mb-4">Ekstrakurikuler</h2>
+
+<div class="row g-4 gallery">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b" class="card-img-top">
+<div class="card-body text-center">
+<h5>Futsal</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" class="card-img-top">
+<div class="card-body text-center">
+<h5>Pramuka</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="card-img-top">
+<div class="card-body text-center">
+<h5>Komputer</h5>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Prestasi -->
+<section id="prestasi" class="py-5">
+<div class="container">
+<h2 class="text-center fw-bold mb-4">Prestasi Sekolah</h2>
+
+<div class="row g-4 gallery">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1544717305-2782549b5136" class="card-img-top">
+<div class="card-body">
+<h5>Juara Olimpiade</h5>
+<p>Siswa meraih juara nasional bidang akademik.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" class="card-img-top">
+<div class="card-body">
+<h5>Juara Olahraga</h5>
+<p>Prestasi gemilang di kejuaraan olahraga.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" class="card-img-top">
+<div class="card-body">
+<h5>Lomba Seni</h5>
+<p>Juara lomba seni tingkat provinsi.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PPDB -->
+<section id="ppdb" class="py-5 bg-primary text-white text-center">
+<div class="container">
+<h2 class="fw-bold mb-3">PPDB Tahun Ajaran Baru</h2>
+<p>Pendaftaran peserta didik baru telah dibuka!</p>
+
+<a href="#" class="btn btn-warning btn-lg mt-2">
+Daftar Sekarang
+</a>
+</div>
+</section>
+
+<!-- Kontak -->
+<section id="kontak" class="py-5">
+<div class="container text-center">
+<h2 class="fw-bold mb-4">Kontak Kami</h2>
+<p>📍 Alamat: Jl. Pendidikan No. 1</p>
+<p>📞 Telepon: 0812-3456-7890</p>
+<p>✉ Email: info@smkfachri.sch.id</p>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3">
+<p>© 2026 SMK Negeri Fachri | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
